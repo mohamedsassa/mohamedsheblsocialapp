@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+/* Route App — Red & Black brand theme */
+:root {
+  --color-brand: #dc2626;           /* red-600 */
+  --color-brand-strong: #b91c1c;    /* red-700 */
+  --color-brand-medium: #fca5a5;    /* red-300 */
+  --color-brand-soft: #fef2f2;      /* red-50 */
+}
